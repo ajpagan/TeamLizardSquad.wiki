@@ -1,2 +1,3 @@
 We you first visit our website you will be asked to log in to your account. 
-    
+After logging in you will be taken to our function page where there are 2 functions, the Inflation Function which will allow the user to see how much their money will inflate over a given amount of years.  The second function is the Interest function which will allow the user to apply interest to the users money over a given amount of time.
+Both functions will ask the user to input their "principle", "Inflation Rate" and "Allotted Time"
